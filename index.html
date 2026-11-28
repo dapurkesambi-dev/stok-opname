@@ -7,7 +7,7 @@
     // HP: tampil persis seperti laptop (lebar 1280px) dan bisa di-zoom, kecuali dipilih "Versi HP" di Pengaturan
     (function () {
       var hp = Math.min(screen.width, screen.height) < 760;
-      if (hp && (localStorage.getItem('tampilanHP') || 'laptop') === 'laptop') {
+      if (hp && (localStorage.getItem('tampilanHP') || 'hp') === 'laptop') {
         document.getElementById('vp').setAttribute('content', 'width=1280, user-scalable=yes, viewport-fit=cover, interactive-widget=resizes-content');
         document.documentElement.classList.add('hp-laptop');
         // Di dalam bingkai (mis. pratinjau Claude) meta viewport diabaikan HP, jadi aplikasi dibungkus
@@ -26,8 +26,8 @@
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-title" content="Stok Opname" />
   <meta name="format-detection" content="telephone=no" />
-  <script type="module" crossorigin src="./assets/index-Bsakk6fL.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-yFFdmwYJ.css">
+  <script type="module" crossorigin src="./assets/index-Dsz_1psj.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BCXPFkyK.css">
 <link rel="manifest" href="./manifest.webmanifest"></head>
 <body>
   <header class="atas">
